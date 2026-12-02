@@ -4,6 +4,24 @@ body {
     text-align: center;
 }
 
+.Map {
+    background: #fff7e8;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.Map h2 {
+    margin-top: 0;
+}
+
+.Map li {
+    margin-bottom: 8px;
+}
+
+.Map a {
+    color: #1d1184;
+    font-weight: bold;
+}
 
 .Hint {
     background: #1ae2a6;
