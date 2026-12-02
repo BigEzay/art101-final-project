@@ -15,20 +15,55 @@ p{
     text-align: left;
     color:rgb(86, 147, 127);
 }
-.Map{ 
+.Map{
     right: 50%;
     border-radius: 20px;
     max-width: 150px;
     margin: 15px;
     background-color: rgb(255, 228, 196);
+    background-image: url(../images/ZooMap.png);
+    height: inherit;
+}
+.Map, p {
+ font-size: larger;
+}
+/* The item box thingy */
+* { 
+    box-sizing: border-box; 
 }
 
-/* The item box thingy */
-* { box-sizing: border-box; }
-body { margin: 24px; font-family: Arial, sans-serif; color: #333; background: rgba(255, 255, 255, 0); }
-p { line-height: 1.5; }
-button { padding: 10px 16px; border: 1px solid #888; background: #f7f7f5; font: inherit; cursor: pointer; }
-.controls { display: flex; flex-wrap: wrap; gap: 10px; }
+body { 
+    margin: 24px; 
+    font-family: Arial, sans-serif; 
+    color: #333; 
+    background: rgba(255, 255, 255, 0);
+ }
 
-#Ant { width: 96px; height: 96px; display: flex; align-items: center; justify-content: center; background: #deded8; border: 1px solid #888; }
-#note { display: none; } 
+p { 
+    line-height: 1.5; 
+}
+button { 
+    padding: 10px 16px; 
+    border: 1px solid #888; 
+    background: #f7f7f5; 
+    font: inherit; 
+    cursor: pointer; 
+}
+.controls { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; }
+
+#Ant { 
+    width: 96px; 
+    height: 96px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    background: #deded8; 
+    border: 1px solid #888; 
+} 
+#note { 
+    display: none; 
+
+} 
