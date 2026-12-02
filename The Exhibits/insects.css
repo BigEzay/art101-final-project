@@ -4,11 +4,12 @@ html{
 
 h1{ 
     text-align: center;
-    color:rgb(49, 97, 99)
+    color:rgb(81, 162, 164); 
 }
 p{
     text-align: center;
-    color:rgb(78, 141, 143)
+    color:rgb(78, 141, 143);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .Map{ 
@@ -16,11 +17,12 @@ p{
     border-radius: 20px;
     max-width: 150px;
     margin: 15px;
-    background-color: bisque;
+    background-color: rgb(255, 228, 196);
 }
+
 /* The item box thingy */
 * { box-sizing: border-box; }
-body { margin: 24px; font-family: Arial, sans-serif; color: #333; background: white; }
+body { margin: 24px; font-family: Arial, sans-serif; color: #333; background: rgba(255, 255, 255, 0); }
 p { line-height: 1.5; }
 button { padding: 10px 16px; border: 1px solid #888; background: #f7f7f5; font: inherit; cursor: pointer; }
 .controls { display: flex; flex-wrap: wrap; gap: 10px; }
