@@ -12,7 +12,8 @@ p{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 #note{
-
+    text-align: left;
+    color:rgb(86, 147, 127);
 }
 .Map{ 
     right: 50%;
