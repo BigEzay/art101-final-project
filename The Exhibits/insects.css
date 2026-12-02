@@ -11,7 +11,9 @@ p{
     color:rgb(78, 141, 143);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+#note{
 
+}
 .Map{ 
     right: 50%;
     border-radius: 20px;
