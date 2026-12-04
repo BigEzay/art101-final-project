@@ -8,9 +8,4 @@ $("#Macaw").click(function() {
         "left": randomLeft + "%",
         "bottom": randomBottom + "px"
     });
-
-    $("#message").text(
-        "The little bunny is exploring somewhere new!"
-    );
-
 });
