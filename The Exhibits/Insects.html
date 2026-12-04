@@ -7,19 +7,49 @@
   <script src="insects.js" defer></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="reveal-hover.js" defer></script>
+    <script src="inspect-item.js" defer></script>
     <body>
+       <!--title-->
+
         <h1>The Insect Enclosure</h1>
     <p>This is where local insects can thrive and make homes for themselves</p>
+    <p>Move the pointer onto the bugs to learn more!</p>
 
-     <p>Move the pointer onto the bugs to learn more!</p>
+    <!--ant pic & hover stuff-->
+
 <div id="AntTalk">
     <div id="item">
-        <img id="Ant" src= "../images/AntReacts.png"> 
-
+        <button id="AntDy">
+        <img id="Ant" src= "../images/AntReacts.png">
+        <span>Ant</span> 
+        </button>
     </div>
-    <p id="note">YO, Im your local ant guide.</p>
+    <p id="note">YO, Im your local ant guide, What are ya looking for?</p>
 </div>
-    
+
+<!--Inspect item codd-->
+
+    <div id="items">
+        <button id="item-a" type="button">
+            <img src="striped-circle.svg" alt="" width="80" height="80">
+            <span>Striped circle</span>
+        </button>
+        <button id="item-b" type="button">
+            <img src="dotted-square.svg" alt="" width="80" height="80">
+            <span>Dotted square</span>
+        </button>
+    </div>
+    <!-- The display function fills this one details area. -->
+    <div id="details" aria-live="polite">
+        <img id="detail-image" alt="" width="110" height="110">
+        <div>
+            <h2 id="detail-name"></h2>
+            <p id="detail-description"></p>
+        </div>
+    </div>    
+
+ <!--Map & Links -->
+
     <h2>Explore More of The Zoo!</h2>
         <div class="Map">
     <ul>
