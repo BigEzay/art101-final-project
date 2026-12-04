@@ -1,5 +1,20 @@
 #page {
-    line-height: 1.5;
+    div.a {
+  line-height: normal;
+}
+
+div.b {
+  line-height: 1.6;
+}
+
+div.c {
+  line-height: 80%;
+}
+
+div.d {
+  line-height: 200%;
+}
+
     max-width: 700px;
     margin: 0 auto 0 auto;
     box-sizing: border-box;
