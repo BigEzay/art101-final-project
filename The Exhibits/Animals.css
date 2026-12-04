@@ -1,19 +1,4 @@
 #page {
-    div.a {
-  line-height: normal;
-}
-
-div.b {
-  line-height: 1.6;
-}
-
-div.c {
-  line-height: 80%;
-}
-
-div.d {
-  line-height: 200%;
-}
 
     max-width: 700px;
     margin: 0 auto 0 auto;
@@ -39,4 +24,22 @@ h3 {
 }
 img {
     width: 200px;
+}
+.top-section {
+    background-color: rgba(241, 223, 255, 0.5); 
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.top-section h2 {
+    margin-top: 0;
+}
+
+.top-section li {
+    margin-bottom: 8px;
+}
+
+.top-section a {
+    color: #ecebf0;
+    font-weight: bold;
 }
