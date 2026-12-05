@@ -19,7 +19,7 @@ body {
 .top-section h1 {
     background-color: rgba(241, 223, 255, 0.5); 
     padding: 20px;
-    border-radius: 12px;
+    border-radius: 0.5px;
 }
 .top-section h2 {
     margin-top: 0;
