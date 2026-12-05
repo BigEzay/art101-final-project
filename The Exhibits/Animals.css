@@ -1,19 +1,4 @@
 #page {
-    div.a {
-  line-height: normal;
-}
-
-div.b {
-  line-height: 1.6;
-}
-
-div.c {
-  line-height: 80%;
-}
-
-div.d {
-  line-height: 200%;
-}
 
     max-width: 700px;
     margin: 0 auto 0 auto;
@@ -31,12 +16,25 @@ body {
     background: #e1f3f1;
     padding: 50px;
 }
-h1,
-h2,
-h3 {
+.top-section h1 {
+    background-color: rgba(241, 223, 255, 0.5); 
+    padding: 20px;
+    border-radius: 12px;
+}
+.top-section h2 {
+    margin-top: 0;
+}
+.top-section h3 {
     color: #e6e3ff;
     font-family: sans-serif;
+    margin-bottom: 8px;
+}
+.top-section h4 {
+    color: #ecebf0;
+    font-weight: bold;
 }
 img {
     width: 200px;
 }
+
+
