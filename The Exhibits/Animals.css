@@ -1,40 +1,27 @@
 #page {
 
-    max-width: 700px;
-    margin: 0 auto 0 auto;
-    box-sizing: border-box;
-    background-color: rgba(111, 112, 161, 0.5);;
+    max-width: 7700px;
+    background-color: rgba(152, 154, 242, 0.5);;
     padding: 30px;
+    border-radius: 50px;
 }
 .top-section {
     display: flex;
-    gap: 30px;
-    align-items: flex-start;
-    margin: 0 0 5px 0;
+     color: #e0dcff;
 }
 body {
-    background: #e1f3f1;
     padding: 50px;
-}
-.top-section h1 {
-    background-color: rgba(241, 223, 255, 0.5); 
-    padding: 20px;
-    border-radius: 0.5px;
-}
-.top-section h2 {
-    margin-top: 0;
+     color: #ffffff;
 }
 .top-section h3 {
-    color: #e6e3ff;
+    color: #e0dcff;
     font-family: sans-serif;
-    margin-bottom: 8px;
-}
-.top-section h4 {
-    color: #ecebf0;
-    font-weight: bold;
 }
 img {
     width: 200px;
 }
+.second {
 
 
+
+}
