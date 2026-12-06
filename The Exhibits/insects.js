@@ -15,12 +15,13 @@ $("#items").hover(
 // Each object keeps one item's related values under named properties.
 let AntDy = {
     name: "Ant-thony",
+    Species:"",
     description: "An Arginitne Ant, hes not from here, his people attempted to invaded the area. They were somewhat sucesfull but for now they are mostly a nucence.(spell check later)",
     image: "../images/AntReacts.png"
 };
 
 let itemA = {
-   name: ""
+   name: "Montey"
 };
 
 let itemB = {
