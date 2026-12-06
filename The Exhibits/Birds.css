@@ -1,68 +1,81 @@
+
 body {
-    margin: 0;
+    margin: 25px;
+    background: linear-gradient(#a7d8ee, #e1efd8);
+    color: #244b65;
     font-family: Arial, sans-serif;
     text-align: center;
+    min-height: 100vh;
 }
 
-.Map {
-    background: #fff7e8;
-    padding: 20px;
-    border-radius: 12px;
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
 }
 
-.Map h2 {
-    margin-top: 0;
-}
-
-.Map li {
-    margin-bottom: 8px;
-}
-
-.Map a {
-    color: #1d1184;
-    font-weight: bold;
+.Hint, .Map {
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
 }
 
 .Hint {
-    background: #1ae2a6;
-    padding: 20px;
-    border-radius: 12px;
+    background: #b5dce9;
 }
 
-.Hint h2 {
-    margin-top: 0;
+.Map {
+    background: #e5e5c8;
 }
 
-.Hint li {
-    margin-bottom: 8px;
+.Map h2 {
+    margin: 0 0 10px;
 }
 
-.Hint a {
-    color: #1d1184;
+.Map ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.Map li {
+    display: inline-block;
+    margin: 8px 15px;
+}
+
+.Map a {
+    color: #3f5837;
     font-weight: bold;
+    text-decoration: none;
+}
+
+.Map a:hover {
+    text-decoration: underline;
+}
+
+/* Flying macaw */
+.MacawTalk {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
 }
 
 #Macaw {
     position: absolute;
-    width: 100px;
-    height: auto;
-
-    bottom: 90px;
+    width: 120px;
+    bottom: 30px;
     left: 20%;
-
     cursor: pointer;
-
-    transition: left 0.7s ease, bottom 0.7s ease;
-
-    z-index: 6;
+    transition: left .7s, bottom .7s;
 }
 
-.MacawTalk { text-align:center; }
-.MacawTalk:hover::after {
-    content: "You can't catch me!";
+#MacawWords {
+    display: none;
     position: absolute;
+    top: 5px;
     left: 50%;
     transform: translateX(-50%);
+<<<<<<< HEAD
+=======
     background: white;
     padding: 8px;
     border: 1px solid black;
@@ -90,55 +103,59 @@ body {
 body {
   font-family: Arial, sans-serif;
   margin: 30px;
+>>>>>>> 3c607549233e22f8c87bc3f908397a509c2fd763
 }
 
+/* Bird enclosure */
 #scene {
-  min-height: 500px;
-  background: lightyellow;
-  border: 2px solid black;
-  position: relative;
-  overflow: hidden;
+    height: 500px;
+    background: linear-gradient(#ffffff20, #ffffff20),
+                url("../images/BirdHabitat.jpg") center/cover;
+    background-color: #b5dce9;
+    border: 3px solid #759a82;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
 }
 
 #creature {
-  width: 120px;
-  height: 120px;
-  border-radius: 30px;
-  padding: 20px;
-  box-sizing: border-box;
-  cursor: pointer;
-  position: absolute;
-  left: 40px;
-  top: 40px;
-  transition: background 0.3s, border-radius 0.3s, transform 0.3s, box-shadow 0.3s;
-  z-index: 2;
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    cursor: pointer;
+    transition: transform .3s, box-shadow .3s;
+}
+
+#thought, #MacawWords {
+    background: #f5faf3;
+    color: #244b65;
+    border: 2px solid #759a82;
+    border-radius: 15px;
+    padding: 10px;
+    pointer-events: none;
 }
 
 #thought {
-  display: none;
-  position: absolute;
-  left: 95px;
-  top: -20px;
-  background: white;
-  border: 2px solid black;
-  border-radius: 20px;
-  padding: 12px;
-  width: 180px;
-  z-index: 3;
-  pointer-events: none;
+    display: none;
+    position: absolute;
+    left: 80px;
+    top: -15px;
+    width: 180px;
+    z-index: 3;
 }
 
 .transformed {
-  background: rgba(230, 230, 250, 0.101);
-  border-radius: 50%;
-  transform: scale(1.2) rotate(10deg);
+    transform: scale(1.2) rotate(10deg);
 }
 
 .following {
-  box-shadow: 0 0 20px black;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #e9ffb0;
 }
 
 #status {
-  font-size: 20px;
-  font-weight: bold;
+    font-size: 18px;
+    font-weight: bold;
 }
