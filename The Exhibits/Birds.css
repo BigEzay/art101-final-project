@@ -85,7 +85,6 @@ body {
 #creature {
   width: 120px;
   height: 120px;
-  background: pink;
   border-radius: 30px;
   padding: 20px;
   box-sizing: border-box;
@@ -112,7 +111,7 @@ body {
 }
 
 .transformed {
-  background: lavender;
+  background: rgba(230, 230, 250, 0.101);
   border-radius: 50%;
   transform: scale(1.2) rotate(10deg);
 }
