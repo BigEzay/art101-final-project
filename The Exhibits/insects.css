@@ -107,57 +107,15 @@ button img {
 
 #detail-image {
     flex-shrink: 0;
-    object-fit: contain;
-}
 
-#detail-name {
-    color: #403323;
-    margin: 0;
+ }
+#detail-name { 
+    margin: 0 0 8px; font-size: 19px;
+ }
+#detail-description { 
+    margin: 0; 
 }
+#deets{
+    background-color: green;
 
-#detail-description {
-    margin: 8px 0 0;
-}
-
-footer {
-    margin-top: auto;
-    border-top: 4px solid #8b7953;
-    border-bottom: none;
-}
-
-.Map {
-    max-width: 400px;
-    margin: auto;
-    padding: 15px;
-    border-radius: 15px;
-    background: linear-gradient(#e9dfc7aa, #e9dfc7aa),
-                url("../images/ZooMap.png") center/cover;
-}
-
-.Map ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.Map li {
-    display: inline-block;
-    margin: 8px;
-}
-
-.Map a {
-    color: #403323;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.Map a:hover {
-    text-decoration: underline;
-}
-
-@media (max-width: 650px) {
-    #note {
-        position: static;
-        margin: auto;
-    }
 }
