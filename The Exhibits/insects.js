@@ -20,9 +20,7 @@ let AntDy = {
 };
 
 let itemA = {
-    name: "Striped circle",
-    description: "A light circle with three dark stripes.",
-    image: "striped-circle.svg"
+   name: ""
 };
 
 let itemB = {
@@ -42,7 +40,7 @@ function showItem(item) {
 }
 
 // .click(...) runs this function when #item-a is clicked.
-$("#item-a").click(function () {
+$("#Ant").click(function () {
     showItem(AntDy);
 });
 
