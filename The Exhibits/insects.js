@@ -1,5 +1,5 @@
 // .hover(...) takes two functions: entering first, leaving second.
-$("#item").hover(
+$("#items").hover(
     function () {
         // Show the note when the pointer enters the item.
         $("#note").show();
@@ -16,13 +16,11 @@ $("#item").hover(
 let AntDy = {
     name: "Ant-thony",
     description: "An Arginitne Ant, hes not from here, his people attempted to invaded the area. They were somewhat sucesfull but for now they are mostly a nucence.(spell check later)",
-    image: "AntReacts.png"
+    image: "../images/AntReacts.png"
 };
 
 let itemA = {
-    name: "Striped circle",
-    description: "A light circle with three dark stripes.",
-    image: "striped-circle.svg"
+   name: ""
 };
 
 let itemB = {
@@ -42,7 +40,7 @@ function showItem(item) {
 }
 
 // .click(...) runs this function when #item-a is clicked.
-$("#item-a").click(function () {
+$("#Ant").click(function () {
     showItem(AntDy);
 });
 
