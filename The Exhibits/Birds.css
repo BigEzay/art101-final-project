@@ -69,6 +69,24 @@ body {
     border-radius: 10px;
 }
 
+#Mordy {
+    width: 100px;
+    height: auto;
+    margin-left: 800px;
+    margin-top: 30px;
+}
+
+.Bluebirdwords {
+    content: "You can't catch me!";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
 body {
   font-family: Arial, sans-serif;
   margin: 30px;

@@ -11,6 +11,8 @@ $("#Macaw").click(function() {
     });
 });
 
+
+
 $("#creature").click(function () {
   $(this).toggleClass("transformed");
   $("#status").text("The creature changed shape.");
