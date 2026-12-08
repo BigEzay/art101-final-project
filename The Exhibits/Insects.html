@@ -1,66 +1,66 @@
 <!doctype html>
 <html lang="en">
-    <head>
-  <meta charset="utf-8">
-  <title>Bugs Nest</title>
-  <link href="insects.css" rel="stylesheet" type="text/css">
-  <script src="insects.js" defer></script>
+<head>
+    <meta charset="utf-8">
+    <title>Bugs Nest</title>
+    <link href="insects.css" rel="stylesheet" type="text/css">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="reveal-hover.js" defer></script>
-    <script src="inspect-item.js" defer></script>
+    <script src="insects.js" defer></script>
+</head>
+<body>
 
-    <body>
-
-       <!--title-->
-
+    <!-- Title -->
+    <header>
         <h1>The Insect Enclosure</h1>
-    <p>This is where local insects can thrive and make homes for themselves</p>
-    <p>Move the pointer onto the bugs to learn more!</p>
+        <p>This is where local insects can thrive and make homes for themselves.</p>
+        <p>Move the pointer onto the bugs to learn more!</p>
+    </header>
 
-    <!--ant pic & hover stuff-->
-     
-<div class="AntDy">
-    <div class="items">
-        <button id="Ant" type="button">
-        <img id="Ant" src="../images/AntReacts.png" alt="">
-        <span>Ant</span> 
-        </button>
+    <!-- Ant pic & hover stuff -->
+    <div id="AntTalk">
+        <div class="items">
+            <button id="AntDy" type="button">
+                <img id="Ant" src="../images/AntReacts.png" alt="Ant">
+                <span>Ant</span>
+            </button>
+        </div>
+        <p id="note">YO, I'm your local ant guide, what are ya looking for?</p>
     </div>
-    <p id="note">YO, Im your local ant guide, What are ya looking for?</p>
-</div>
 
-<!--Inspect item code-->
-
-   <div class="items">
+    <!-- Inspect item code -->
+    <div class="items">
         <button id="item-a" type="button">
             <img src="striped-circle.svg" alt="" width="80" height="80">
             <span>Striped circle</span>
         </button>
+
         <button id="item-b" type="button">
             <img src="dotted-square.svg" alt="" width="80" height="80">
             <span>Dotted square</span>
         </button>
     </div>
-    <!-- The display function fills this one details area. -->
+
+    <!-- The display function fills this one details area -->
     <div id="details" aria-live="polite">
         <img id="detail-image" alt="" width="110" height="110">
-        <div>
+        <div id="Deets">
             <h2 id="detail-name"></h2>
             <p id="detail-description"></p>
-        </div> 
-    </div>    
-
- <!--Map & Links -->
-
-    <h2>Explore More of The Zoo!</h2>
-        <div class="Map">
-    <ul>
-        <li><a href="../index.html">Entrence</a></li>
-            <li><a href="../The Exhibits/Animals.html">Animals</a></li>
-            <li><a href="../The Exhibits/Birds.html">Birds</a></li>
-            <li><a href="../The Exhibits/Reptiles.html">Reptiles</a></li>
-    </ul>
         </div>
-    
-    </body>
+    </div>
+
+    <!-- Map & Links -->
+    <footer>
+        <h2>Explore More of The Zoo!</h2>
+        <div class="Map">
+            <ul>
+                <li><a href="../index.html">Entrance</a></li>
+                <li><a href="Animals.html">Animals</a></li>
+                <li><a href="Birds.html">Birds</a></li>
+                <li><a href="Reptiles.html">Reptiles</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
 </html>

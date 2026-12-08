@@ -1,25 +1,137 @@
-#page {
 
-    max-width: 7700px;
-    background-color: rgba(152, 154, 242, 0.5);;
+body {
+    margin: 0;
     padding: 30px;
-    border-radius: 50px;
+    background: linear-gradient(#0005, #0005),
+                url("../images/Forest.jpg") center/cover fixed;
+    color: #eee8fa;
+    font-family: Arial, sans-serif;
 }
+
+/* Main page */
+#page {
+    transform: none !important;
+}
+
+body > #page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+    background: #302d44b3;
+    border-radius: 25px;
+}
+
+h1, h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: 40px;
+    padding: 15px;
+    border-bottom: 2px solid #9788b5;
+}
+
+h3, p {
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 1.7;
+}
+
+/* Individual animal panels */
+.top-section, #sec-animal, #third-animal, .Map {
+    background: #514966ed;
+    border: 1px solid #9788b5;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px #0004;
+}
+
+/* Deer introduction */
 .top-section {
     display: flex;
-     color: #e0dcff;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
 }
-body {
-    padding: 50px;
-     color: #ffffff;
+
+#introduction {
+    flex: 3 1 300px;
 }
-.top-section h3 {
+
+.profile {
+    flex: 1 1 250px;
+    text-align: center;
+}
+
+/* Animal headings */
+.animal-title {
+    font-size: 28px;
     color: #e0dcff;
-    font-family: sans-serif;
+    margin: 0 0 20px;
 }
+
+/* Animal photography */
 img {
-    width: 200px;
+    display: block;
+    width: 400px;
+    max-width: 100%;
+    margin: 15px auto;
+    border-radius: 12px;
+    transform: none !important;
+    cursor: pointer;
+    transition: .3s;
 }
-#nokotan{
-    width: 200px;
+
+img:hover {
+    filter: brightness(1.15);
+    transform: scale(1.03) !important;
+}
+
+/* Exhibit navigation */
+.Map ol {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+}
+
+.Map li {
+    background: #302d44;
+    border-radius: 12px;
+    padding: 12px;
+    width: 160px;
+    text-align: center;
+}
+
+.Map img {
+    height: 110px;
+    object-fit: cover;
+    margin: 0 auto 10px;
+}
+
+.Map a {
+    color: #eee8fa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Enlarged image viewer */
+#photo-view {
+    position: fixed;
+    inset: 0;
+    background: #000d;
+    display: grid;
+    place-items: center;
+    cursor: zoom-out;
+    z-index: 100;
+}
+
+#photo-view img {
+    width: auto;
+    max-width: 85vw;
+    max-height: 80vh;
 }
