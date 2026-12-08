@@ -15,7 +15,7 @@ let AntDy = {
     Species:"Argentine ant",
     description: "An Arginitne Ant, hes not from here, his people attempted to invaded the area. They were somewhat sucesfull but for now they are mostly a nucence.(spell check later)",
 
-    image: "../images/AntReacts.png"
+    image: "../images/AntThony.jpeg"
 };
 
 let itemA = {
