@@ -11,29 +11,10 @@ $("#Macaw").click(function () {
     $("#MacawWords").text("You can't catch me!").fadeIn().delay(800).fadeOut();
 });
 
-<<<<<<< HEAD
 // Show the macaw's dialogue.
 $("#Macaw").hover(
     function () { $("#MacawWords").stop(true, true).fadeIn(); },
     function () { $("#MacawWords").stop(true, true).fadeOut(); }
-=======
-
-
-$("#creature").click(function () {
-  $(this).toggleClass("transformed");
-  $("#status").text("The creature changed shape.");
-});
-
-$("#creature").hover(
-  function () {
-    $("#thought").stop(true, true).slideDown(300);
-    $("#status").text("The creature revealed a thought.");
-  },
-  function () {
-    $("#thought").stop(true, true).slideUp(300);
-    $("#status").text("The thought disappeared.");
-  }
->>>>>>> 3c607549233e22f8c87bc3f908397a509c2fd763
 );
 
 // Change the creature's appearance.
