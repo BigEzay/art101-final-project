@@ -9,8 +9,7 @@ body {
 }
 
 h1 {
-    font-family: Georgia, serif;
-    font-size: 36px;
+    font: bold 36px Georgia, serif;
 }
 
 .Hint, .Map {
@@ -19,42 +18,20 @@ h1 {
     margin-bottom: 15px;
 }
 
-.Hint {
-    background: #b5dce9;
-}
+.Hint { background: #b5dce9; }
+.Map { background: #e5e5c8; }
+.Map h2 { margin: 0 0 10px; }
+.Map ol { list-style: none; padding: 0; margin: 0; }
+.Map li { display: inline-block; margin: 8px 15px; }
+.Map a { color: #3f5837; font-weight: bold; text-decoration: none; }
+.Map a:hover { text-decoration: underline; }
 
-.Map {
-    background: #e5e5c8;
-}
-
-.Map h2 {
-    margin: 0 0 10px;
-}
-
-.Map ol {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.Map li {
-    display: inline-block;
-    margin: 8px 15px;
-}
-
-.Map a {
-    color: #3f5837;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.Map a:hover {
-    text-decoration: underline;
-}
-
-/* Flying macaw */
-.MacawTalk {
+/* Birds */
+.MacawTalk, .Bluebird, #scene {
     position: relative;
+}
+
+.MacawTalk {
     height: 200px;
     overflow: hidden;
 }
@@ -68,23 +45,41 @@ h1 {
     transition: left .7s, bottom .7s;
 }
 
-#MacawWords {
+#Mordy {
+    width: 150px;
+    cursor: pointer;
+}
+
+/* Dialogue bubbles */
+#thought, #MacawWords, #Bluebirdwords {
     display: none;
     position: absolute;
+    background: #f5faf3;
+    border: 2px solid #759a82;
+    border-radius: 15px;
+    padding: 10px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+#MacawWords, #Bluebirdwords {
     top: 5px;
     left: 50%;
     transform: translateX(-50%);
 }
 
+#thought {
+    left: 80px;
+    top: -15px;
+    width: 180px;
+}
+
 /* Bird enclosure */
 #scene {
     height: 500px;
-    background: linear-gradient(#ffffff20, #ffffff20),
-                url("../images/BirdHabitat.jpg") center/cover;
-    background-color: #b5dce9;
+    background: url("../images/BirdHabitat.jpg") center/cover #b5dce9;
     border: 3px solid #759a82;
     border-radius: 20px;
-    position: relative;
     overflow: hidden;
 }
 
@@ -98,34 +93,6 @@ h1 {
     transition: transform .3s, box-shadow .3s;
 }
 
-#thought, #MacawWords {
-    background: #f5faf3;
-    color: #244b65;
-    border: 2px solid #759a82;
-    border-radius: 15px;
-    padding: 10px;
-    pointer-events: none;
-}
-
-#thought {
-    display: none;
-    position: absolute;
-    left: 80px;
-    top: -15px;
-    width: 180px;
-    z-index: 3;
-}
-
-.transformed {
-    transform: scale(1.2) rotate(10deg);
-}
-
-.following {
-    border-radius: 50%;
-    box-shadow: 0 0 20px #e9ffb0;
-}
-
-#status {
-    font-size: 18px;
-    font-weight: bold;
-}
+.transformed { transform: scale(1.2) rotate(10deg); }
+.following { border-radius: 50%; box-shadow: 0 0 20px #e9ffb0; }
+#status { font-size: 18px; font-weight: bold; }

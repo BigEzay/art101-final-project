@@ -1,7 +1,6 @@
-
 body {
     margin: 0;
-    background: #dce3ce;
+    background: url("../images/ReptileHabitat.jpg") center/cover fixed;
     color: #34523b;
     font-family: Arial, sans-serif;
 }
@@ -26,13 +25,19 @@ h1, h2 {
 #collection {
     text-align: center;
     font-size: 18px;
-    margin: 25px;
+    margin: 20px auto;
+    padding: 10px;
+    background: #dce3ce;
+    width: fit-content;
+    border-radius: 6px;
 }
 
 main {
     max-width: 950px;
     margin: auto;
     padding: 0 25px;
+    background: #dce3cee8;
+    border-radius: 8px;
 }
 
 .reptile {
@@ -79,4 +84,25 @@ button:hover {
 
 footer {
     margin-top: 30px;
+}
+
+.Map {
+    background: #bdcbaa;
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.Map a {
+    display: inline-block;
+    color: #34523b;
+    margin: 8px 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Map a:hover {
+    text-decoration: underline;
 }
