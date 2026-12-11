@@ -17,7 +17,7 @@ $(".profile img, #sec-animal img, #third-animal img").click(function () {
     `);
 
     $("#photo-view").click(function () {
-        $(this).remove();
+        $(this).remove(); 
     });
 });
 
